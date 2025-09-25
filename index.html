@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เอกสารสรุป: ธรรมชาติและลักษณะเด่นของภาษาไทย</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --success: #2ecc71;
+            --warning: #f39c12;
+            --info: #17a2b8;
+            --thai-color: #b8312f;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--thai-color), #d9534f);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: rgba(255,255,255,0.1);
+            transform: rotate(30deg);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            position: relative;
+            margin-bottom: 20px;
+        }
+        
+        .executive-summary {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 5px solid var(--thai-color);
+            position: relative;
+        }
+        
+        .summary-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: var(--light);
+        }
+        
+        .section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--thai-color);
+        }
+        
+        .section-title {
+            color: var(--primary);
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+        
+        .section-title i {
+            margin-right: 15px;
+            font-size: 1.8rem;
+            background: var(--thai-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 25px 0;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--thai-color);
+            position: relative;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.3rem;
+        }
+        
+        .card h3 span {
+            background-color: var(--thai-color);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        li::before {
+            content: "•";
+            color: var(--thai-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #fff9e6, #ffeaa7);
+            padding: 20px;
+            border-left: 5px solid var(--warning);
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            font-weight: 600;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .comparison-table th {
+            background-color: var(--thai-color);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .comparison-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .comparison-table tr:hover {
+            background-color: #e8f4fc;
+        }
+        
+        .key-points {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .point {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--success);
+            transition: transform 0.3s ease;
+        }
+        
+        .point:hover {
+            transform: translateY(-5px);
+        }
+        
+        .point h4 {
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .point h4 i {
+            margin-right: 10px;
+            color: var(--success);
+        }
+        
+        .conclusion {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 5px solid var(--success);
+            position: relative;
+        }
+        
+        .conclusion::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%232ecc71" opacity="0.1"><path d="M9 21.035l-9-8.638 2.791-2.87 6.156 5.874 12.21-12.436L24 5.782z"/></svg>') no-repeat;
+            background-size: contain;
+        }
+        
+        .stat-box {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .stat {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            text-align: center;
+            flex: 1;
+            min-width: 180px;
+            border-top: 4px solid var(--info);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--thai-color);
+        }
+        
+        .feature-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        
+        .language-levels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .level {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .level-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: var(--thai-color);
+        }
+        
+        .curriculum-structure {
+            background: linear-gradient(135deg, #e8f4fc, #d1ecf1);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid var(--info);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #eee;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .section-title i {
+                width: 40px;
+                height: 40px;
+                font-size: 1.4rem;
+            }
+            
+            .key-points {
+                flex-direction: column;
+            }
+            
+            .stat-box {
+                flex-direction: column;
+            }
+            
+            .language-levels {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-language"></i> เอกสารสรุปสำหรับผู้บริหาร</h1>
+            <p class="subtitle">เรื่อง: ธรรมชาติและลักษณะเด่นของภาษาไทย</p>
+            <p>เอกสารฉบับนี้สังเคราะห์ข้อมูลเชิงลึกเกี่ยวกับธรรมชาติของภาษาและลักษณะเฉพาะของภาษาไทย</p>
+        </header>
+        
+        <section class="executive-summary">
+            <i class="summary-icon fas fa-file-alt"></i>
+            <h2>📊 ภาพรวมและสาระสำคัญ</h2>
+            <p>เอกสารฉบับนี้สรุปสาระสำคัญเกี่ยวกับธรรมชาติของภาษาและลักษณะเฉพาะของภาษาไทย โดยอ้างอิงจากแหล่งข้อมูลที่ครอบคลุมเนื้อหาในระดับมัธยมศึกษาตอนปลาย ภาษาไทยเป็นภาษาที่มีเอกลักษณ์เฉพาะตัวทั้งในด้านโครงสร้าง ไวยากรณ์ และระบบเสียง ซึ่งสะท้อนถึงวัฒนธรรมและวิธีคิดของคนไทย</p>
+            
+            <div class="stat-box">
+                <div class="stat">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">ประเภทหลักของภาษา</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">ลักษณะเด่นของภาษาไทย</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">สาระการเรียนรู้หลัก</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">700+</div>
+                    <div class="stat-label">ปีอายุภาษาไทยเขียน</div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2 class="section-title"><i class="fas fa-globe"></i> 1. ธรรมชาติและพลวัตของภาษา</h2>
+            <p>ภาษาเป็นเครื่องมือสำคัญที่มนุษย์ใช้ในการสื่อสารเพื่อแสดงความคิด ความรู้สึก และความต้องการ เนื่องจากมนุษย์อยู่ร่วมกันเป็นสังคม จึงจำเป็นต้องมีภาษาเพื่อการปฏิสัมพันธ์</p>
+            
+            <div class="grid-container">
+                <div class="card">
+                    <h3><span>1</span> วัจนภาษา</h3>
+                    <p>ภาษาที่ใช้ถ้อยคำในการสื่อสารโดยตรง</p>
+                    <ul>
+                        <li><strong>ภาษาพูด:</strong> รูปแบบพื้นฐานของทุกภาษา</li>
+                        <li><strong>ภาษาเขียน:</strong> เกิดจากวิวัฒนาการในการถอดเสียงพูดให้เป็นตัวอักษร</li>
+                        <li><strong>ข้อสังเกต:</strong> บางภาษามีเพียงภาษาพูด ไม่มีภาษาเขียนเป็นของตนเอง</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><span>2</span> อวัจนภาษา</h3>
+                    <p>ภาษาที่ไม่ใช่ทั้งคำพูดและตัวเขียน แต่เป็นการสื่อสารผ่านสัญลักษณ์หรืออากัปกิริยา</p>
+                    <ul>
+                        <li><strong>แววตาและสีหน้า:</strong> บอกอารมณ์และความรู้สึก</li>
+                        <li><strong>ท่าทางและน้ำเสียง:</strong> แสดงทัศนคติและเจตนา</li>
+                        <li><strong>เครื่องหมายและสัญลักษณ์:</strong> ไฟจราจร, สัญลักษณ์ทางศาสนา</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3>องค์ประกอบของการสื่อสาร</h3>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>องค์ประกอบ</th>
+                        <th>คำอธิบาย</th>
+                        <th>ตัวอย่าง</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ผู้ส่งสาร</strong></td>
+                        <td>บุคคล กลุ่มบุคคล หรือองค์กรที่ต้องการสื่อสาร</td>
+                        <td>ครู, โฆษก, นักข่าว</td>
+                    </tr>
+                    <tr>
+                        <td><strong>สาร</strong></td>
+                        <td>เรื่องราวหรือเนื้อหาที่ต้องการแจ้งไปยังผู้รับสาร</td>
+                        <td>ข่าวสาร, คำสอน, โฆษณา</td>
+                    </tr>
+                    <tr>
+                        <td><strong>สื่อ</strong></td>
+                        <td>ช่องทางที่ใช้ในการนำสารไปสู่ผู้รับสาร</td>
+                        <td>คลื่นเสียง, ตัวอักษร, ภาพ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ผู้รับสาร</strong></td>
+                        <td>ผู้ฟัง ผู้อ่าน หรือผู้ชมที่ได้รับสาร</td>
+                        <td>นักเรียน, ผู้ชมทีวี, ผู้อ่านหนังสือ</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="highlight">
+                <strong>ภาษามีพลวัตและเปลี่ยนแปลงตลอดเวลา</strong> ตามปัจจัยแวดล้อม เช่น เทคโนโลยีใหม่ อิทธิพลของสื่อ และการเปลี่ยนแปลงทางสังคม ทำให้เกิดคำศัพท์ใหม่และคำศัพท์เดิมอาจเลือนหายไป
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2 class="section-title"><i class="fas fa-star"></i> 2. ลักษณะเด่นของภาษาไทย</h2>
+            <p>ภาษาไทยมีลักษณะเด่นหลายประการที่สะท้อนวัฒนธรรมและโครงสร้างทางภาษาที่เป็นเอกลักษณ์</p>
+            
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-title">1. เป็นภาษาคำโดด (Isolating Language)</div>
+                    <p>คำส่วนใหญ่ในภาษาไทยเป็นคำพยางค์เดียวและมีความหมายสมบูรณ์ในตัวเอง เช่น พ่อ, แม่, ไป, มา</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">2. ไม่มีการเปลี่ยนแปลงรูปศัพท์</div>
+                    <p>คำในภาษาไทยจะไม่เปลี่ยนรูปไปตามเพศ พจน์ หรือกาล แต่จะใช้คำอื่นมาประกอบเพื่อบอกความหมาย</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">3. การเรียงลำดับคำมีความสำคัญ</div>
+                    <p>การสลับตำแหน่งของคำในประโยคจะทำให้ความหมายเปลี่ยนไปทันที เช่น "ไปไม่ได้" vs "ไม่ได้ไป"</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">4. วางคำขยายไว้หลังคำหลัก</div>
+                    <p>คำวิเศษณ์หรือคำขยายจะอยู่ด้านหลังคำที่ต้องการขยายเสมอ เช่น "ดอกไม้สีแดง"</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">5. มีเสียงและรูปวรรณยุกต์</div>
+                    <p>ระดับเสียงสูงต่ำของคำทำให้ความหมายแตกต่างกัน เช่น ปา, ป่า, ป้า</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">6. สะกดตรงตามมาตราตัวสะกด</div>
+                    <p>คำไทยแท้ส่วนใหญ่จะใช้ตัวสะกดตรงตามมาตราแม่ของตนเอง</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">7. มีลักษณะนาม (Classifiers)</div>
+                    <p>มีการใช้คำบอกลักษณะของนามเพื่อระบุรูปพรรณสัณฐานหรือจำนวน เช่น ช้าง 1 เชือก</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">8. มีการสร้างคำขึ้นใหม่</div>
+                    <p>ภาษาไทยสร้างคำใหม่ได้ 5 วิธีหลัก ได้แก่ คำประสม, คำซ้อน, คำซ้ำ, คำสมาส, คำสนธิ</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">9. มีคำที่มีความหมายหลายอย่าง</div>
+                    <p>คำเดียวกันสามารถมีความหมายได้หลายอย่าง ขึ้นอยู่กับบริบทของประโยค</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-title">10. มีระดับของภาษา</div>
+                    <p>มีการใช้ภาษาที่แตกต่างกันไปตามระดับของบุคคล กาลเทศะ และโอกาส</p>
+                </div>
+            </div>
+            
+            <h3>ระดับของภาษาไทย</h3>
+            <div class="language-levels">
+                <div class="level">
+                    <div class="level-title">ภาษาราชการ</div>
+                    <p>ใช้ในวงราชการและเอกสารทางการ มีความเป็นทางการสูง</p>
+                </div>
+                <div class="level">
+                    <div class="level-title">ภาษากึ่งทางการ</div>
+                    <p>ใช้ในการสื่อสารทั่วไปในสังคม มีความเหมาะสมในสถานการณ์ส่วนใหญ่</p>
+                </div>
+                <div class="level">
+                    <div class="level-title">ภาษากันเอง</div>
+                    <p>ใช้ระหว่างเพื่อนหรือคนใกล้ชิด มีความเป็นกันเองสูง</p>
+                </div>
+                <div class="level">
+                    <div class="level-title">คำราชาศัพท์</div>
+                    <p>ใช้กับพระมหากษัตริย์และพระราชวงศ์ มีระเบียบแบบแผนเฉพาะ</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> 3. โครงสร้างหลักสูตรภาษาไทยระดับมัธยมศึกษาตอนปลาย</h2>
+            <p>หลักสูตรวิชาภาษาไทยระดับ ม.ปลาย แบ่งเนื้อหาออกเป็น 5 สาระการเรียนรู้ โดยมีการจัดลำดับเนื้อหาให้เกิดการเรียนรู้แบบต่อยอดจากพื้นฐานไปสู่การประยุกต์ใช้ขั้นสูงในแต่ละชั้นปี</p>
+            
+            <div class="key-points">
+                <div class="point">
+                    <h4><i class="fas fa-book-reader"></i> 1. การอ่าน</h4>
+                    <p>พัฒนาทักษะการอ่านทุกระดับ ตั้งแต่การอ่านออกเสียง การอ่านจับใจความ ไปจนถึงการอ่านวิเคราะห์และประเมินค่าเนื้อหารูปแบบต่างๆ</p>
+                </div>
+                <div class="point">
+                    <h4><i class="fas fa-pen-fancy"></i> 2. การเขียน</h4>
+                    <p>ฝึกเขียนหลากหลายรูปแบบทั้งงานเขียนเชิงสร้างสรรค์และงานเขียนเชิงวิชาการ พัฒนาเทคนิคการเขียนที่มีประสิทธิภาพ</p>
+                </div>
+                <div class="point">
+                    <h4><i class="fas fa-comments"></i> 3. การฟัง การดู และการพูด</h4>
+                    <p>พัฒนาทักษะการสื่อสารทั้งการฟังอย่างมีวิจารณญาณ การพูดโน้มน้าวใจ และการนำเสนอที่มีประสิทธิภาพ</p>
+                </div>
+                <div class="point">
+                    <h4><i class="fas fa-language"></i> 4. หลักการใช้ภาษาไทย</h4>
+                    <p>เรียนรู้ไวยากรณ์และโครงสร้างภาษา การใช้คำให้ถูกต้องเหมาะสม และพัฒนาความรู้ด้านภาษาศาสตร์เบื้องต้น</p>
+                </div>
+                <div class="point">
+                    <h4><i class="fas fa-monument"></i> 5. วรรณคดีและวรรณกรรม</h4>
+                    <p>ศึกษางานวรรณศิลป์ไทยทั้งโบราณและสมัยใหม่ วิเคราะห์คุณค่าด้านเนื้อหาและรูปแบบการประพันธ์</p>
+                </div>
+            </div>
+            
+            <div class="curriculum-structure">
+                <h3>การพัฒนาการเรียนรู้ตามระดับชั้น</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>ระดับชั้น</th>
+                            <th>จุดเน้นของเนื้อหา</th>
+                            <th>ตัวอย่างหัวข้อการเรียนรู้</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ม.4 (พื้นฐาน)</strong></td>
+                            <td>ธรรมชาติและพลังของภาษา ลักษณะของภาษาไทย</td>
+                            <td>วัจนภาษาและอวัจนภาษา, เสียงในภาษาไทย, คำราชาศัพท์</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ม.5 (ต่อยอดและวิเคราะห์)</strong></td>
+                            <td>วัฒนธรรมกับภาษา การใช้ภาษาให้ตรงเจตนา</td>
+                            <td>ภาษาถิ่น, การเชื่อมประโยค, ฉันทลักษณ์ขั้นสูง</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ม.6 (ประยุกต์ใช้ขั้นสูง)</strong></td>
+                            <td>ระดับภาษาและอิทธิพลของภาษา</td>
+                            <td>การใช้ระดับภาษาให้เหมาะกับกาลเทศะ, ภาษาต่างประเทศในภาษาไทย</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <section class="conclusion">
+            <h2>✅ สรุปและข้อเสนอแนะ</h2>
+            <p>ภาษาไทยเป็นภาษาที่มีเอกลักษณ์เฉพาะตัวทั้งในด้านโครงสร้าง ไวยากรณ์ และระบบเสียง ซึ่งสะท้อนถึงวัฒนธรรมและวิธีคิดของคนไทย การเข้าใจธรรมชาติและลักษณะเด่นของภาษาไทยเป็นพื้นฐานสำคัญสำหรับการพัฒนาทักษะทางภาษาและการสื่อสารอย่างมีประสิทธิภาพ</p>
+            
+            <div class="highlight">
+                <strong>ข้อเสนอแนะสำหรับผู้บริหาร:</strong> ควรส่งเสริมการจัดการเรียนการสอนที่คำนึงถึงลักษณะเฉพาะของภาษาไทย และบูรณาการความรู้เกี่ยวกับธรรมชาติของภาษาเข้ากับทักษะการสื่อสารในชีวิตประจำวัน
+            </div>
+            
+            <p>การรักษาและส่งเสริมเอกลักษณ์ของภาษาไทยควบคู่ไปกับการพัฒนาทักษะทางภาษาที่สอดคล้องกับบริบทสมัยใหม่จะเป็นประโยชน์ต่อผู้เรียนในการใช้ภาษาไทยอย่างมีประสิทธิภาพในโลกยุคปัจจุบัน</p>
+        </section>
+        
+        <footer>
+            <p>thepbodint จัดทำโดยระชบซันปีที่4/4 
+    
+    นำเสนวในนัวโกรงงานหัองเกี่ยกับเว็บไซตัใหัความรูัระตับมปลาย";</p>
+        </footer>
+    </div>
+
+    <script>
+        // เพิ่มเอฟเฟกต์เมื่อเลื่อนถึงส่วนต่างๆ
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card, .point, .feature-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
